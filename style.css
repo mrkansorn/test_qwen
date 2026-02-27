@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+    color: #0f0;
+    font-family: 'Courier New', monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.game-container {
+    text-align: center;
+    position: relative;
+}
+
+#title {
+    color: #ff0;
+    text-shadow: 0 0 10px #ff0, 0 0 20px #ff0;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    letter-spacing: 3px;
+}
+
+#score-display {
+    color: #0ff;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    text-shadow: 0 0 5px #0ff;
+}
+
+#gameCanvas {
+    border: 3px solid #0f0;
+    background-color: #000;
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.5);
+}
+
+#gameOver {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.8);
+    border: 3px solid #f00;
+    padding: 30px;
+    text-align: center;
+    z-index: 10;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+}
+
+#gameOver h2 {
+    color: #f00;
+    text-shadow: 0 0 10px #f00;
+    font-size: 2em;
+    margin: 0 0 15px;
+}
+
+#gameOver p {
+    color: #fff;
+    font-size: 1.2em;
+    margin: 10px 0;
+}
+
+#restart-btn {
+    background-color: #f00;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.2em;
+    cursor: pointer;
+    font-family: 'Courier New', monospace;
+    text-transform: uppercase;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+}
+
+#restart-btn:hover {
+    background-color: #ff0;
+    color: #000;
+}
+
+.hidden {
+    display: none;
+}
+
+#instructions {
+    color: #0f0;
+    margin-top: 15px;
+    font-size: 0.9em;
+    text-shadow: 0 0 5px #0f0;
+}
